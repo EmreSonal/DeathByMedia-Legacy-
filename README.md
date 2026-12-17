@@ -1,3 +1,5 @@
+# THIS IS A LEGACY VERSION THAT IS NO LONGER SUPPORTED
+
 # Media Toolkit
 
 A minimal, monochrome desktop app for media conversion and YouTube downloading. Built with Svelte + Electron.
